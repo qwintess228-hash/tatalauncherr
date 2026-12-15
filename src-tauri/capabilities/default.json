@@ -1,0 +1,13 @@
+{
+  "identifier": "default",
+  "description": "default",
+  "windows": [
+    "main"
+  ],
+  "permissions": [
+    "core:default",
+    "dialog:default",
+    "updater:default",
+    "process:default"
+  ]
+}

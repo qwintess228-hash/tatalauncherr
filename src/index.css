@@ -1,0 +1,11 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+html, body, #root { height: 100%; margin: 0; background: #14101a; color: #f4e9f0; font-family: "Segoe UI", system-ui, sans-serif; overflow: hidden; }
+.glass { background: rgba(30, 22, 36, 0.55); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); border: 1px solid rgba(255,255,255,0.08); border-radius: 18px; }
+.btn { padding: 8px 16px; border-radius: 12px; background: rgba(255,255,255,0.08); transition: all .2s; }
+.btn:hover { background: rgba(245,138,182,0.28); transform: translateY(-1px); }
+.btn-pink { background: linear-gradient(135deg, #f58ab6, #d84a85); font-weight: 600; box-shadow: 0 6px 24px rgba(236,106,160,.35); }
+.btn-pink:hover { filter: brightness(1.1); }
+.inp { background: rgba(0,0,0,0.3); border: 1px solid rgba(255,255,255,0.1); border-radius: 12px; padding: 8px 12px; outline: none; color: inherit; }
+.inp:focus { border-color: #f58ab6; }
+.fade { animation: fade .3s ease; } @keyframes fade { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+::-webkit-scrollbar { width: 8px; } ::-webkit-scrollbar-thumb { background: rgba(245,138,182,.35); border-radius: 8px; }
